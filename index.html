@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naseema Jainab | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h2 class="logo">Naseema</h2>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <ul id="nav-links">
+    <li><a href="#home" onclick="toggleMenu()">Home</a></li>
+    <li><a href="#about" onclick="toggleMenu()">About</a></li>
+    <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+    <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+    <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Home -->
+<section id="home" class="home">
+  <h1>Hi, I'm <span>Naseema Jainab</span></h1>
+  <p>Full Stack Web Developer</p>
+  <button onclick="scrollToSection('projects')">View Projects</button>
+</section>
+
+<!-- About -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Software and Web Developer with hands-on experience in full-stack development
+    and responsive UI design. Passionate about building scalable and user-friendly
+    web applications using modern technologies.
+  </p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-container">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>React</span>
+    <span>Node.js</span>
+    <span>Express</span>
+    <span>MongoDB</span>
+    <span>SQL</span>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project-card">
+    <h3>Contact Management System</h3>
+    <p>CRUD-based application using React, Node.js, Express, MongoDB.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>My Book App</h3>
+    <p>Book management system using Node.js, Express, MongoDB.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>PlantSmart</h3>
+    <p>AI-based plant analysis web application with responsive UI.</p>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>Email: naseemajainab@gmail.com</p>
+  <p>Phone: +91 9952298931</p>
+  <p>
+    LinkedIn:
+    <a href="https://linkedin.com/in/naseema-jainab-a-038143297" target="_blank">
+      linkedin.com/in/naseema-jainab-a-038143297
+    </a>
+  </p>
+</section>
+
+<footer>
+  <p>© 2025 Naseema Jainab</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

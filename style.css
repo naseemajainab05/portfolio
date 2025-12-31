@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  color: #fff;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: #00adb5;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* Sections */
+section {
+  padding: 60px 80px;
+}
+
+.home {
+  min-height: 90vh;
+  background: linear-gradient(to right, #00adb5, #393e46);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.home span {
+  color: #ffd369;
+}
+
+button {
+  width: 160px;
+  padding: 10px;
+  margin-top: 20px;
+  border: none;
+  background: #ffd369;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Skills */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.skills-container span {
+  background: #eee;
+  margin: 8px;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+/* Projects */
+.project-card {
+  background: #f4f4f4;
+  padding: 20px;
+  margin: 15px 0;
+  border-left: 5px solid #00adb5;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+
+  nav {
+    padding: 15px 20px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav ul {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #111;
+    width: 100%;
+    flex-direction: column;
+    display: none;
+  }
+
+  nav ul li {
+    margin: 15px 0;
+    text-align: center;
+  }
+
+  nav ul.show {
+    display: flex;
+  }
+
+  section {
+    padding: 40px 20px;
+  }
+
+  .home h1 {
+    font-size: 28px;
+  }
+
+  .home p {
+    font-size: 16px;
+  }
+
+  button {
+    width: 140px;
+  }
+}
